@@ -47,11 +47,10 @@ python -m streamlit run app.py --server.maxUploadSize 2048
 
 ---
 
-## Tecnologías
-
-- Python 3.11
-- Streamlit
-- Pillow
+Tecnologías utilizadas
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)
+![Pillow](https://img.shields.io/badge/Pillow-11557C?style=for-the-badge&logo=Python&logoColor=white)
 
 ---
 
